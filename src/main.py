@@ -20,7 +20,7 @@ ilo_state = {
     "temperatures": {},
     "last_updated": None,
     "manual_speeds": manual_default,
-    "mode": "auto" # auto, manual, silent
+    "mode": "silent" # auto, manual, silent
 }
 
 # Auxiliary functions to manage fans, temps and modes
